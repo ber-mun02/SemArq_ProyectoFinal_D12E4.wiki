@@ -8,3 +8,12 @@ Algunas características a destacar sobre este son su arquitectura RISC, o sea q
 
 El origen de este microprocesador se deriva a 1981 en la universidad de Stanford, donde John L. Hennessy lideraría un equipo para desarrollar un circuito capaz de mejorar el rendimiento de la computadora a través de la segmentación, lo cual es descrito cuando dentro de un circuito paralelo se lleva a cabo un proceso simultáneo de instrucciones en distinta fase. Con esto en mente quería evitar el tedio de los ciclos separados tras la vuelta de reloj. Es decir que una vez que se diera un ciclo determinado, todo el proceso ya hubiera sido finalizado y diera el resultado completo y no por partes. 
 Posteriormente, observando el potencial del proyecto, Hennessy abandonaría a la universidad para fundar MIPS Computer System. Donde se dedicaría al desarrollo y establecimiento de su procesador.  Donde ya para 1999 estaría consolidado él y sus licencias creativas y teniendo gran éxito con sus procesadores MIPS32 y MIPS64. Elementos que serían importantes dentro sistemas embebidos (estos son sistemas de funciones limitadas, con un uso específico) como productos de la línea SGI, Windows CE, routers y videoconsolas. 
+
+
+***
+
+Referencias:
+
+* https://www.infor.uva.es/~bastida/OC/TRABAJO1_MIPS.pdf
+* http://www.dirinfo.unsl.edu.ar/arquitectura2/teorias/unidad_1_a.pdf
+

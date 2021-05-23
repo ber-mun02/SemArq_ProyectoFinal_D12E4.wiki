@@ -9,3 +9,9 @@ Las instrucciones son operaciones básicas que puede realizar un computador; una
 * **Offset:** o desplazamiento.
 
 ![instrucciones_mips](https://user-images.githubusercontent.com/84328528/119277745-fad3f880-bbe6-11eb-895c-81d9d13c9cb4.jpg)
+
+***
+
+Referencias:
+* https://www.infor.uva.es/~bastida/OC/TRABAJO1_MIPS.pdf
+* http://www.dirinfo.unsl.edu.ar/arquitectura2/teorias/unidad_1_a.pdf

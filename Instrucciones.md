@@ -5,7 +5,7 @@ Las instrucciones son operaciones básicas que puede realizar un computador; una
 * **Rt:** segundo registro operando 
 * **Rd:** registro operando destino, almacena el resultado de la operación.
 * **Shamt:** tamaño de desplazamiento (shift amount).
-* **Funct** función, selecciona la variante específica del campo op, código de función.
+* **Funct:** función, selecciona la variante específica del campo op, código de función.
 * **Offset:** o desplazamiento.
 
 ![instrucciones_mips](https://user-images.githubusercontent.com/84328528/119277745-fad3f880-bbe6-11eb-895c-81d9d13c9cb4.jpg)

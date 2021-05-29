@@ -5,6 +5,4 @@ Dentro de nuestro proyecto haremos uso de distintos multiplexores, herramientas 
 Dentro de la línea 10 de ambas imágenes podemos observar como es que se inicia cada uno de los bloques _always_. En el siguiente renglón haciendo uso del _case_ podemos ver que evaluando la entrada de _regule_ y el valor que este tiene es que se le asignará un valor a la salida del mismo multiplexor. 
 
 
-![mux_5](https://user-images.githubusercontent.com/84328528/119281675-2b725d00-bbfc-11eb-9079-2aa3e18adb93.jpg)
-
-![mux_32](https://user-images.githubusercontent.com/84328528/119281685-34fbc500-bbfc-11eb-9319-e12504413835.jpg)
+![mux_5](https://user-images.githubusercontent.com/84328528/120080554-1fb0eb80-c07f-11eb-8f2c-e4be8115ed3a.jpg)
